@@ -1,0 +1,6 @@
+{
+  "name": "EcoSense",
+  "description": "AI-powered environmental monitoring and sustainability intelligence platform for communities and smart cities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
